@@ -1,6 +1,6 @@
 # Claude Dev Workflow
 
-A portable, seven-stage development workflow for Claude Code: 30 skills plus a CLAUDE.md template that wires them together. Drop it into any project and get the same pipeline: interrogate the idea, write the PRD, slice it into vertical issues, build with enforced gates, prove it in a real browser, review with fresh eyes, ship.
+A portable, seven-stage development workflow for Claude Code: 32 skills plus a CLAUDE.md template that wires them together. Drop it into any project and get the same pipeline: interrogate the idea, write the PRD, slice it into vertical issues, build with enforced gates, prove it in a real browser, review with fresh eyes, ship.
 
 Written for current Claude models, which verify and correct their own work as they go. The workflow therefore never instructs a re-check — it defines what finished looks like and reviews only where fresh information exists. See [Design principles](#design-principles-why-it-works).
 
@@ -20,7 +20,7 @@ Not every task runs the whole pipeline. CLAUDE.md routes work by **lane**, picke
 
 Always on: `caveman` (compressed responses, ~75% fewer output tokens) and `track` (compaction-proof checklist, auto-fires on 5+ step plans, gates "done").
 
-Off-pipeline: `qa-sweep`, `mobile-view` (quality passes), `compact-checkpoint`, `handoff` (session continuity), `improve`, `improve-codebase-architecture` (codebase health), `better-sqlite3-rebuild`, `youtube-transcript`, `playwright-cli` (toolbox). Launch and operations: `shipping-and-launch` (called by `finish-branch` for a go-live), `performance-optimization` (measure first, then fix), `observability-and-instrumentation` (logging, metrics and alerts written with the feature). Skill authoring uses the prerequisite `skill-creator` (below).
+Off-pipeline: `qa-sweep`, `mobile-view` (quality passes), `compact-checkpoint`, `handoff` (session continuity), `improve`, `improve-codebase-architecture` (codebase health), `better-sqlite3-rebuild`, `youtube-transcript`, `playwright-cli` (toolbox). Email: `react-email` (templates as React components, rendered and sent from app code, via Resend; vendored from resend/react-email), `email-html-mjml` (cross-client HTML for any email platform, Outlook and Gmail safe; vendored from framix-team/skill-email-html-mjml). Launch and operations: `shipping-and-launch` (called by `finish-branch` for a go-live), `performance-optimization` (measure first, then fix), `observability-and-instrumentation` (logging, metrics and alerts written with the feature). Skill authoring uses the prerequisite `skill-creator` (below).
 
 ## Install into a project
 
