@@ -30,7 +30,7 @@ Run the project's build, test, and lint commands (per CLAUDE.md's Project Profil
 
 ## 3. Merge and push
 
-No options menu. The branch got its one approval at the Go gate before any of this was built; asking again here is the stop that was removed. Merge, push, and report.
+No options menu, and no stop in chat. Where the project puts merge commands on its permission ask list, the permission prompt on the merge command is the user's approval: issue the command and let it ask. Otherwise the Go gate was the approval. Merge, push, and report.
 
 Discarding a branch is the exception: never on your own initiative, only on explicit user request, and with confirmation.
 
@@ -46,7 +46,7 @@ Then run `/watch-ci` and babysit the Actions runs until green, fixing failures. 
 
 ## 5. Clean up
 
-Delete the merged feature branch (confirm first, permission rule; both repos if nested).
+Delete the merged feature branch (both repos if nested); the project's permission rules decide whether that prompts.
 
 ## 6. Sharpen
 

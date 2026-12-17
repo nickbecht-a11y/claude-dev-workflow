@@ -69,7 +69,7 @@ The subagent must not receive your summary of the work. This is not a re-check o
 - Tick the acceptance criteria in the issue file one by one, then delete it (git history is the archive). A criterion about what a user *receives* is ticked against the surface, not the diff.
 - **Carry the ticked list into the commit body.** "git history is the archive" is only true of what git actually holds, and the ticks usually are not: the file is committed unticked when `/to-issues` publishes it, ticked in the working tree here, then deleted, so the ticked version never becomes a commit and history shows added-unticked then deleted-unticked. A later reviewer reading that history rightly treats the work as unverified. Paste the ticked list with its per-criterion evidence under the commit's prose.
 - Commit to the current feature branch; reference the issue number in the message.
-- **The report**, in CLAUDE.md's five-heading format. All five headings print, "none" where empty:
+- **The report**, in CLAUDE.md's five-heading format. When this issue is the whole run, post it. When more issues follow, do not end the turn: append its Done, Bugs, Suggestions and Questions to the run ledger (the project's `/track` file, if it keeps one) and start the next issue; the run's one combined report comes at the end. A question met while building is decided by your recommendation and recorded as decided, never asked mid-run. All five headings print, "none" where empty:
 
 ```
 ## Issue <NN>: <title>
@@ -87,7 +87,7 @@ Never declare done with an unchecked track box, a failing test, or an unfixed Cr
 
 ## Batch mode: `/loop /implement`
 
-Looping this skill turns it into a backlog worker: each iteration takes the next unblocked issue through every gate above, unattended. Rules that only apply under the loop:
+Looping this skill, or being told to work a list of issues, turns it into a backlog worker: each iteration takes the next unblocked issue through every gate above, unattended, without ending a turn between issues. Rules that apply to any multi-issue run:
 
 - **Skip, don't stall.** An issue that turns out blocked, ambiguous, or needing a user decision gets skipped with a one-line note; take the next unblocked issue. The reason goes to the batch report's **Questions**, phrased as the decision needed, not as a status.
 - **Terminate cleanly.** No workable issues left (folder empty, or everything remaining is skipped/blocked): end the loop (stop the wakeups), then post one batch report in the same five-heading format, covering the run rather than a single issue.
